@@ -9,12 +9,12 @@ function App() {
   // Text content dictionary for i18n
   const t = {
     es: {
-      nav_home: '/Inicio', nav_services: '/Servicios', nav_contact: '/Contacto',
+      nav_home: '/Inicio', nav_services: '/Servicios', nav_projects: '/Proyectos', nav_contact: '/Contacto',
       status: '[ ESTADO: ACEPTANDO PROYECTOS ]',
       hero_sys: 'Sistemas', hero_rob: 'Robustos.', hero_web: 'Webs', hero_real: 'Reales.',
       hero_desc: 'No uso plantillas genéricas. Construyo sistemas a medida y páginas web que tienen alma, velocidad y que resuelven los problemas técnicos de tu negocio.',
       btn_services: 'Ejecutar_Servicios()', btn_connect: 'Conectar',
-      title_services: 'Lo_que_Hago',
+      title_services: 'Lo_que_Hago', title_projects: 'Casos_de_Estudio',
       serv1_title: 'Desarrollo Web', serv1_desc: 'Páginas rápidas, responsivas y que destacan sobre el resto. Diseño experiencias digitales (landing pages, e-commerce, portafolios) que no parecen salidas de una cadena de montaje.',
       serv2_title: 'Sistemas a Medida', serv2_desc: 'El motor detrás de tu negocio. Creo paneles de administración, CRM, y aplicaciones web complejas para que gestiones tu información sin depender de software cerrado.',
       contact_title1: '¿Iniciamos un', contact_title2: 'Proyecto?',
@@ -22,12 +22,12 @@ function App() {
       status_avail: 'DISPONIBLE'
     },
     en: {
-      nav_home: '/Home', nav_services: '/Services', nav_contact: '/Contact',
+      nav_home: '/Home', nav_services: '/Services', nav_projects: '/Projects', nav_contact: '/Contact',
       status: '[ STATUS: ACCEPTING PROJECTS ]',
       hero_sys: 'Robust', hero_rob: 'Systems.', hero_web: 'Real', hero_real: 'Websites.',
       hero_desc: 'I don\'t use generic templates. I build custom systems and web pages that have soul, speed, and solve the technical problems of your business.',
       btn_services: 'Run_Services()', btn_connect: 'Connect',
-      title_services: 'What_I_Do',
+      title_services: 'What_I_Do', title_projects: 'Case_Studies',
       serv1_title: 'Web Development', serv1_desc: 'Fast, responsive pages that stand out. I design digital experiences (landing pages, e-commerce, portfolios) that don\'t look like they came off an assembly line.',
       serv2_title: 'Custom Systems', serv2_desc: 'The engine behind your business. I create admin panels, CRMs, and complex web apps so you can manage your data without relying on closed software.',
       contact_title1: 'Let\'s start a', contact_title2: 'Project?',
@@ -98,6 +98,7 @@ function App() {
             <nav className="hidden md:flex gap-6 font-mono text-sm">
               <a href="#about" className="hover:text-analog-accent hover:-translate-y-1 transition-transform decoration-2 underline-offset-4 hover:underline">{text.nav_home}</a>
               <a href="#services" className="hover:text-analog-accent hover:-translate-y-1 transition-transform decoration-2 underline-offset-4 hover:underline">{text.nav_services}</a>
+              <a href="#projects" className="hover:text-analog-accent hover:-translate-y-1 transition-transform decoration-2 underline-offset-4 hover:underline">{text.nav_projects}</a>
               <a href="#contact" className="hover:text-analog-accent hover:-translate-y-1 transition-transform decoration-2 underline-offset-4 hover:underline">{text.nav_contact}</a>
             </nav>
 
@@ -118,6 +119,7 @@ function App() {
             <nav className="flex flex-col gap-8 font-mono text-2xl text-center">
               <a href="#about" onClick={() => setIsMobileMenuOpen(false)} className="hover:text-analog-accent">{text.nav_home}</a>
               <a href="#services" onClick={() => setIsMobileMenuOpen(false)} className="hover:text-analog-accent">{text.nav_services}</a>
+              <a href="#projects" onClick={() => setIsMobileMenuOpen(false)} className="hover:text-analog-accent">{text.nav_projects}</a>
               <a href="#contact" onClick={() => setIsMobileMenuOpen(false)} className="hover:text-analog-accent">{text.nav_contact}</a>
             </nav>
           </div>
@@ -214,6 +216,49 @@ function App() {
                 <div className="flex gap-2 font-mono text-xs font-bold text-analog-text">
                   <span className="border border-analog-text px-2 py-1">Backend</span>
                   <span className="border border-analog-text px-2 py-1">Arquitectura</span>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          {/* Projects Section */}
+          <section id="projects" className="mb-32">
+            <div className="flex items-center gap-4 mb-16">
+              <h2 className="font-mono text-3xl font-bold uppercase tracking-widest">{text.title_projects}</h2>
+              <div className="h-[2px] bg-analog-text flex-grow max-w-xs"></div>
+            </div>
+
+            <div className="border-4 border-analog-text bg-analog-bg p-6 md:p-8 relative shadow-[12px_12px_0_0_var(--color-analog-accent)] hover:-translate-y-2 hover:translate-x-2 hover:shadow-[4px_4px_0_0_var(--color-analog-accent)] transition-all">
+              <div className="absolute top-0 left-0 bg-analog-text text-analog-bg font-mono text-xs font-bold px-3 py-1">
+                E-COMMERCE // FRONTEND
+              </div>
+              
+              <div className="mt-6 flex flex-col md:flex-row gap-8 items-center">
+                <div className="w-full md:w-1/2 border-2 border-analog-text aspect-video bg-analog-text/5 flex items-center justify-center relative overflow-hidden group">
+                  <div className="absolute inset-0 bg-[url('/mockup-floresteria1.jpg')] bg-center bg-no-repeat bg-cover opacity-90 group-hover:opacity-100 group-hover:scale-105 transition-all duration-300"></div>
+                </div>
+                
+                <div className="w-full md:w-1/2">
+                  <h3 className="text-3xl font-bold mb-4 font-sans tracking-tight">Beatriz. Floristería</h3>
+                  <p className="font-mono text-sm text-analog-text/80 mb-6 leading-relaxed">
+                    Plataforma digital interactiva para una floristería local. Diseñada y desarrollada para ofrecer una experiencia de usuario fluida con un enfoque total en el rendimiento, la accesibilidad y la conversión móvil.
+                  </p>
+                  
+                  <div className="flex flex-wrap gap-2 font-mono text-xs font-bold mb-6">
+                    <span className="border border-analog-secondary text-analog-secondary px-2 py-1">React</span>
+                    <span className="border border-analog-secondary text-analog-secondary px-2 py-1">TypeScript</span>
+                    <span className="border border-analog-secondary text-analog-secondary px-2 py-1">Tailwind CSS</span>
+                    <span className="border border-analog-secondary text-analog-secondary px-2 py-1">Vite</span>
+                  </div>
+
+                  <div className="flex gap-4 font-mono text-sm font-bold">
+                    <a href="#" className="border-2 border-analog-text px-4 py-2 hover:bg-analog-text hover:text-analog-bg transition-colors flex items-center gap-2">
+                      <span>[ LIVE_DEMO ]</span>
+                    </a>
+                    <a href="#" className="border-2 border-analog-text px-4 py-2 hover:bg-analog-text hover:text-analog-bg transition-colors flex items-center gap-2">
+                      <span>[ GITHUB ]</span>
+                    </a>
+                  </div>
                 </div>
               </div>
             </div>
