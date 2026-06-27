@@ -252,10 +252,10 @@ function App() {
                   </div>
 
                   <div className="flex gap-4 font-mono text-sm font-bold">
-                    <a href="#" className="border-2 border-analog-text px-4 py-2 hover:bg-analog-text hover:text-analog-bg transition-colors flex items-center gap-2">
+                    <a href="https://floresteria-beatriz.vercel.app/" className="border-2 border-analog-text px-4 py-2 hover:bg-analog-text hover:text-analog-bg transition-colors flex items-center gap-2">
                       <span>[ LIVE_DEMO ]</span>
                     </a>
-                    <a href="#" className="border-2 border-analog-text px-4 py-2 hover:bg-analog-text hover:text-analog-bg transition-colors flex items-center gap-2">
+                    <a href="https://github.com/CarlosMoiseHerreraAlvarado/Floresteria_Beatriz" className="border-2 border-analog-text px-4 py-2 hover:bg-analog-text hover:text-analog-bg transition-colors flex items-center gap-2">
                       <span>[ GITHUB ]</span>
                     </a>
                   </div>
